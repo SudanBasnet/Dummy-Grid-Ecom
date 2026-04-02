@@ -1,0 +1,124 @@
+body {
+  margin: 0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.wrapper {
+  display: grid;
+  gap: 5px;
+  grid-template-areas:
+    "h1 h1 h1"
+    "header header header"
+    "banner banner o1"
+    "banner banner o2"
+    "sm m m"
+    "recent m m"
+    "t m m"
+    "f f f";
+}
+.wrapper > * {
+  display: grid;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+h1 {
+  background: blue;
+  color: white;
+  grid-area: h1;
+}
+
+header {
+  background: rgb(255, 9, 9);
+  color: white;
+  grid-area: header;
+}
+.banner {
+  background: linear-gradient(135deg, red, blue);
+  color: white;
+  min-height: 20vh;
+  grid-area: banner;
+}
+.off1 {
+  background: rgb(255, 62, 9);
+  color: white;
+  grid-area: o1;
+}
+
+.off2 {
+  background: rgb(132, 0, 255);
+  color: white;
+  grid-area: o2;
+}
+.side-menu {
+  background: rgb(0, 86, 157);
+  color: white;
+  grid-area: sm;
+}
+.recent {
+  background: rgb(125, 35, 89);
+  color: white;
+  grid-area: recent;
+}
+.tags {
+  background: rgb(118, 1, 15);
+  color: white;
+  grid-area: t;
+}
+
+/* .product1 {
+  min-height: 30vh;
+
+  color: white;
+  grid-area: p;
+} */
+
+.main {
+  min-height: 30vh;
+  background: radial-gradient(rgb(132, 0, 255), rgb(152, 94, 0), blue);
+  color: white;
+  grid-area: m;
+}
+
+footer {
+  background: rgb(0, 0, 0);
+  color: white;
+  grid-area: f;
+}
+/* ipad */
+@media (max-width: 992px) {
+  .wrapper {
+    grid-template-areas:
+      "h1 h1 "
+      "header header "
+      "banner banner "
+      "banner banner "
+      "o1 o2 "
+      "sm sm "
+      "m m"
+      "recent t"
+      "f f";
+  }
+}
+
+/* iphones */
+@media (max-width: 550px) {
+  .wrapper {
+    grid-template-areas:
+      "h1 "
+      "header  "
+      "banner "
+      "banner  "
+      "o1"
+      "o2 "
+      "sm "
+      "m"
+      "t"
+      "recent"
+      "f";
+  }
+}
